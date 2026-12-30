@@ -9,3 +9,5 @@ Run npm test, npm run build and npm run check:browser. The last command expects 
 - Visual review led to corrections to rotated UVs, step shading, tree placement, construction supports, forest density and camera framing. Some visible approximations remain, particularly the organic silhouettes, upper ornament, excavation surfaces and close-up figures. The simulation is not a survey record.
 
 A repeatable date means the same historical composition. The ambient animation clock continues while a date is held, so two frames from that year can show different poses.
+
+The initial GitHub Pages deployment was exercised in a fresh Chrome session at both viewport sizes. The public checks included playback, PNG download, language switching and comparisons. Review of the separate 24 fps export exposed a camera intersection with the canopy. The forest shot was redirected along the plaza clearing.

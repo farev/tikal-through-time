@@ -55,3 +55,14 @@ With Chrome installed and the dev server running, `npm run check:browser` exerci
 The scene uses constructed meshes and original foliage sprites. It does not include photogrammetry, rigged character assets, a full pedestrian navigation mesh, surveyed room plans or a hydraulic simulation. Some walk routes, people and vegetation can intersect geometry. Fly mode allows unrestricted inspection. Rendering speed depends on the GPU, especially in comparison mode.
 
 [Plan](docs/PLAN.md) · [Sources and licenses](docs/ATTRIBUTION.md) · [Prompt record](docs/PROMPTS.md) · [Verification](docs/QA.md)
+
+## Record the tour
+
+For a reproducible export with dates and an ambient mix, start the development server, then run the following commands in a second terminal. Chrome and FFmpeg with libx264 are required. Allow about 1 GB of scratch space. Capture writes 960 JPEG frames into captures/tour, replacing previous frames of the same names. The encoder refuses to overwrite an existing movie.
+
+```sh
+node scripts/showcase.mjs
+sh scripts/encode.sh
+```
+
+The result is captures/tikal.mp4, 40 seconds at 1920 × 1080 and 24 fps. The capture script steps the application's animation clock and adds title and date typography. Every view comes from the live renderer.
